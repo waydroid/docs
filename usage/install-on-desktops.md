@@ -46,11 +46,11 @@ The same instructions apply to the Fedora Immutable variants, but you should use
 rpm-ostree install waydroid
 ```
 
-## openSUSE Tumbleweed/Slowroll
+## openSUSE Tumbleweed/Slowroll and Leap 16.x
 
-User @runa-chin had created a detailed guide about installing Waydroid on openSUSE Tumbleweed or openSUSE Slowroll:
+Thanks to the openSUSE community, you can also find instructions and troubleshooting tips on their wiki:
 
-{% embed url="https://github.com/waydroid/waydroid/discussions/1463" %}
+{% embed url="https://en.opensuse.org/Portal:Waydroid" %}
 
 ## KISS Linux
 
